@@ -34,7 +34,7 @@ namespace pr
 		ChromeTraceTimer( const ChromeTraceTimer& ) = delete;
 		ChromeTraceTimer& operator=( const ChromeTraceTimer& ) = delete;
 
-		ChromeTraceEvent ChromeTraceTimer::getElapsedEvent() const;
+		ChromeTraceEvent getElapsedEvent() const;
 		void label( const char* format, ... );
 		std::string& operator[]( std::string key );
 
